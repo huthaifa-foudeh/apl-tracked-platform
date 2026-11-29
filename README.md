@@ -1,4 +1,4 @@
-# Tracked Robotic Platform — 350 kg Payload Class
+# Tracked Robotic Platform — Designed for a 350 kg Payload
 
 A four-corner tracked ground platform designed at the Autonomous Platforms Lab (APL), Jordan University of Science and Technology, targeting a 350 kg payload for industrial and logistics applications.
 
@@ -14,7 +14,7 @@ This repository documents the mechanical design, the drivetrain, the wiring, and
 
 | Parameter | Value |
 |---|---|
-| Payload class | 350 kg |
+| Design payload target | 350 kg (frame not built, not load-tested) |
 | Locomotion | Tracked, four driven corners |
 | Drivetrain | Paired BLDC hub motors per corner |
 | Applications | Industrial and logistics |
